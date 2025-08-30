@@ -1,0 +1,51 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <style>
+        .container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    border-radius: 80%;
+    padding: 10px;
+}
+input {
+  display: block;
+  margin: 0 auto;
+
+  }
+  input{
+    width: 50%;
+    max-width: 400px;
+  }
+  input:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+    </style>
+</head>
+<body style="background-color: dimgrey;">
+    <div class="container">
+        <input type="password" id="senha" placeholder="Digite a senha">
+        <button type="button" onclick="verificar()">Entrar</button>
+    </div>
+
+    <script>
+        function verificar() {
+            let senha = document.getElementById("senha").value.trim();
+            let senhaCorreta = "171220";
+
+            if (senha === senhaCorreta) {
+                alert("Senha correta, morango do amor!");
+                window.location.href = "https://www.xvideos.com/";
+            } else {
+                alert("Senha incorreta, tente novamente!");
+            }
+        }
+    </script>
+</body>
+</html>
